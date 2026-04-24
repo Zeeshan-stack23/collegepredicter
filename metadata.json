@@ -1,0 +1,6 @@
+{
+  "name": "CUET PG Navigator",
+  "description": "Predict potential college admissions for CUET PG SCQP09 (CS & IT) based on your score using Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
